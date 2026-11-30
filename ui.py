@@ -1,4 +1,4 @@
-import math
+from math import isfinite
 
 
 # Raised when the player refuses to enter a valid choice repeatedly
@@ -97,7 +97,7 @@ def ask_bet(balance: float) -> float:
             print("  Please, enter a valid number, like 5.78.")
             continue
 
-        if not math.isfinite(bet) or bet <= 0.0 or bet > balance:
+        if not isfinite(bet) or bet <= 0.0 or bet > balance:
             print(f"  Your bet must be greater than 0.00 and at most ${balance:.2f}.")
             continue
 
