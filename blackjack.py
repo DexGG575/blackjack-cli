@@ -198,6 +198,24 @@ def play_round(deck: Deck, balance: float, gambling: bool) -> float:
     )
 
 
+def check_balance_milestones(
+    balance: float, manager_warned: bool
+) -> tuple[float, bool, bool]:
+    if round(balance, 2) == 777.77:
+        show_jackpot_easter_egg()
+        return 1_000_000.00, manager_warned, False
+
+    if balance > 1000.00 and not manager_warned:
+        show_manager_panic_easter_egg()
+        return balance, True, True
+
+    if balance > 2100.00:
+        show_security_ban_easter_egg(balance)
+        return balance, manager_warned, False
+
+    return balance, manager_warned, True
+
+
 def main() -> None:
     deck = Deck()
     balance: float = 100.0

@@ -152,20 +152,20 @@ def ask_hit_or_stand() -> str:
 
 
 def show_jackpot_easter_egg() -> None:
-    print("\n" + "★" * 42)
+    print("\n" + "★" * 44)
     print(r"""
-        _____  _    ____ _  ______   ___ _____ _
-        |__  / / \  / ___| |/ /  _ \ / _ \_   _| |
-        / / / _ \| |   | ' /| |_) | | | || | | |
-        / /_/ ___ \ |___| . \|  __/| |_| || | |_|
-        /____/_/   \_\____|_|\_\_|    \___/ |_| (_)
+         _   _    ____ _  ______   ___ _____ _
+        | | / \  / ___| |/ /  _ \ / _ \_   _| |
+     _  | |/ _ \| |   | ' /| |_) | | | || | | |
+    | |_| / ___ \ |___| . \|  __/| |_| || | |_|
+     \___/_/   \_\____|_|\_\_|    \___/ |_| (_)
     """)
     print("  🎰 EXACT $777.77! IMPOSSIBLE ODDS! 🎰")
     print("  You just hit the secret casino vault!")
     print("  The house awards you $1,000,000.00!")
     print("  💰 Final Balance: $1,000,000.00")
     print("  Retire in peace, legend. 😎")
-    print("★" * 42 + "\n")
+    print("★" * 44 + "\n")
 
 
 def show_manager_panic_easter_egg() -> None:
