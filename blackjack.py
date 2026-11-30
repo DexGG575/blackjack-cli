@@ -45,7 +45,7 @@ def resolve_natural_blackjack(
         if gambling:
             payout = round(bet * 1.5, 2)
             balance = round(balance + bet + payout, 2)
-            print(f"  Blackjack pays 3:2. You won ${payout:.2f}!")
+            print(f"  You won ${payout:.2f}!")
     else:
         print("\n  💥 Dealer has blackjack. You lost! 😭")
         if gambling:
@@ -154,7 +154,6 @@ def play_round(deck: Deck, balance: float, gambling: bool) -> float:
     player: list[Card] = []
     dealer: list[Card] = []
 
-    # Deal 2 cards each. Dealer's second card is hidden.
     player.append(deck.draw())
     dealer.append(deck.draw())
     player.append(deck.draw())

@@ -30,8 +30,10 @@ def show_greetings() -> None:
     print_banner()
     print("\n  Welcome to the table!")
 
-    if not ask_yes_no("Have you played Blackjack before?"):
-        while True:
+    played = ask_yes_no("Have you played Blackjack before?")
+
+    while True:
+        if not played:
             print("\n  ── How to play ──────────────────────────")
             print("  • Goal: get closer to 21 than the dealer,")
             print("    without going over.")
@@ -60,6 +62,8 @@ def show_greetings() -> None:
             if ask_yes_no("Did you understand?"):
                 break
             print("  Please, read the instructions again.")
+        else:
+            break
 
     print("\n  Great! let's play! 🎲")
 
