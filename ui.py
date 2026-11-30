@@ -149,3 +149,35 @@ def ask_hit_or_stand() -> str:
 
     print("  I HATE YOU! 🤬")
     raise PlayerRageQuitError("Player failed to enter 'h' or 's' after multiple warnings.")
+
+
+def show_jackpot_easter_egg() -> None:
+    print("\n" + "★" * 42)
+    print(r"""
+        _____  _    ____ _  ______   ___ _____ _
+        |__  / / \  / ___| |/ /  _ \ / _ \_   _| |
+        / / / _ \| |   | ' /| |_) | | | || | | |
+        / /_/ ___ \ |___| . \|  __/| |_| || | |_|
+        /____/_/   \_\____|_|\_\_|    \___/ |_| (_)
+    """)
+    print("  🎰 EXACT $777.77! IMPOSSIBLE ODDS! 🎰")
+    print("  You just hit the secret casino vault!")
+    print("  The house awards you $1,000,000.00!")
+    print("  💰 Final Balance: $1,000,000.00")
+    print("  Retire in peace, legend. 😎")
+    print("★" * 42 + "\n")
+
+
+def show_manager_panic_easter_egg() -> None:
+    print("\n  😰 [PIT BOSS]: *sweating nervously*")
+    print("  \"Hey pal... you're cleaning us out over here.")
+    print("   Take it easy on the dealer, alright?\"")
+    print("  (The casino lets you keep playing... for now.)\n")
+
+
+def show_security_ban_easter_egg(balance: float) -> None:
+    print("\n  🚨 [SECURITY]: \"Alright, show's over!\"")
+    print("  Two massive bouncers grab you by the shoulders.")
+    print("  \"Nobody wins over $2,100.00 without counting cards!\"")
+    print(f"  They toss you out the front door with your ${balance:.2f}.")
+    print("  🚫 You have been permanently banned from the casino.\n")

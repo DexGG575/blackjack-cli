@@ -10,6 +10,9 @@ from ui import (
     print_banner,
     print_divider,
     show_greetings,
+    show_jackpot_easter_egg,
+    show_manager_panic_easter_egg,
+    show_security_ban_easter_egg,
 )
 
 
@@ -198,6 +201,7 @@ def play_round(deck: Deck, balance: float, gambling: bool) -> float:
 def main() -> None:
     deck = Deck()
     balance: float = 100.0
+    manager_warned: bool = False
 
     try:
         show_greetings()
@@ -208,8 +212,15 @@ def main() -> None:
 
             if gambling:
                 print(f"  💰 Your balance: ${balance:.2f}")
+
                 if balance <= 0:
                     print("\n  💸 You're broke! No more money to gamble. 😭")
+                    break
+
+                balance, manager_warned, keep_playing = check_balance_milestones(
+                    balance, manager_warned
+                )
+                if not keep_playing:
                     break
 
             if not ask_yes_no("Want to play again?"):
