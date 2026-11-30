@@ -4,7 +4,7 @@ A command-line Blackjack game written in Python featuring a 6-deck shoe, interac
 
 ## Features
 
-- **6-Deck Shoe:** Uses a 312-card shoe (`cards.py`) that automatically reshuffles when fewer than 25% (78 cards) remain.
+- **6-Deck Shoe:** Uses a 312-card shoe that automatically reshuffles when fewer than 25% (78 cards) remain.
 - **Beginner-Friendly Tutorial:** Includes an optional in-game rules walkthrough before the first hand.
 - **Two Game Modes:**
   - **Free Play:** Play casually without tracking money.
@@ -16,8 +16,7 @@ A command-line Blackjack game written in Python featuring a 6-deck shoe, interac
 
 ## Requirements
 
-* **Python 3.10+** (uses built-in type hints such as `list[Card]`)
-* No external libraries required—uses only the Python standard library (`math`, `random`, `sys`).
+* **Python 3.10+**
 
 ## How to Run
 
@@ -38,5 +37,4 @@ python3 blackjack.py
 
 * **`h`** — **Hit:** Draw another card.
 * **`s`** — **Stand:** End your turn and let the dealer play (dealer draws until reaching 17 or higher).
-* **`y` / `n**` — Answer prompts for tutorials, gambling mode, insurance, and replaying rounds.
-
+* **`y` / `n`** — Answer prompts for tutorials, gambling mode, insurance, and replaying rounds.
